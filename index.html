@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porfolio Webentwiklerin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-brand-bg-blau min-h-screen grid grid-rows-[minmax(80px, auto)_1fr_minmax(120px, auto)]">
+
+    <!-- HEADER -->
+    <header class="bg-brand-blau fixed top-0 mx-auto w-full z-40
+    border-b-2 border-brand-orange shadow-gray-900 shadow-2xl">
+
+        <!-- DESKTOP-MENU -->
+        <nav class="desktop w-brand text-brand-light 
+            mx-auto md:items-center
+            hidden
+            md:block md:flex md:justify-between md:p-2">
+            <h1 class="underline text-3xl">&lt;/&nbsp;WEB&nbsp;&gt;</h1>
+            <ul class="desktop-menu flex gap-8 md:gap5">
+                <li><a class=" hover:text-brand-orange-2 hover:underline" href="#ubermich">Über mich</a></li>
+                <li><a class=" hover:text-brand-orange-2 hover:underline" href="#servise">Services</a></li>
+                <li><a class=" hover:text-brand-orange-2 hover:underline" href="#technologies">Technologies</a></li>
+                <li><a class=" hover:text-brand-orange-2 hover:underline" href="#projects">Projekte</a></li>
+                <li><a class=" hover:text-brand-orange-2 hover:underline" href="#contact">Contact</a></li>
+            </ul>
+            <div><a class="button bg-brand-orange-2 p-2 rounded-brand" href="#contact">Nachfrage</a></div>
+        </nav>
+
+        <!-- MOBILE MENU -->
+        <nav class="mobile flex container justify-between items-center
+           text-brand-light  p-6 rounded-2xl  mx-auto md:hidden">
+            <h1 class="underline text-3xl">&lt;/&nbsp;WEB&nbsp;&gt;</h1>
+            <div class="order-1">
+                <input type="checkbox" class="peer hidden" id="menuToggle">
+                <label for="menuToggle" class="hamburger text-brand-orange-2 z-5">☰</label>
+                <ul class="mobile-menu bg-brand-blau p-3 gap-3 flex-col absolute top-10 right-10 
+            hidden peer-checked:flex">
+                    <li><a class=" hover:text-brand-orange-2 hover:underline" href="#ubermich">Über mich</a></li>
+                    <li><a class=" hover:text-brand-orange-2 hover:underline" href="#servise">Services</a></li>
+                    <li><a class=" hover:text-brand-orange-2 hover:underline" href="#technologies">Technologies</a></li>
+                    <li><a class=" hover:text-brand-orange-2 hover:underline" href="#projects">Projekte</a></li>
+                    <li><a class=" hover:text-brand-orange-2 hover:underline" href="#contact">Contact</a></li>
+                </ul>
+
+            </div>
+            <div><a class="button bg-brand-orange p-2 rounded-brand" href="#contact">Nachfrage</a></div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main class=" mx-auto w-brand">
+        <!-- HERO BLOCK -->
+        <div class="hero_block grid gap-8 items-center mt-30 p-5 text-brand-light
+        sm:grid-cols-2
+        md:grid-cols-2
+        lg:grid-cols-[35%_40%_10%] ">
+            <div>
+                <span class="text-4xl text-brand-grey">Hallo, ich bin</span><br>
+                <span class="text-4xl text-brand-orange ">Kseniia Romanenko</span><br>
+                <span class="text-4xl font-bold ">Frontend Entwicklerin</span><br>
+                <p>Moderne Webentwicklung mit Fokus auf Responsive Design und sauberen Code.</p>
+                <a href="#contact">Projekt anfragen</a>
+                <a href="#projekte">Meine Projekte</a>
+            </div>
+            <div class="mein-foto   ">
+                <div class="relative
+            mx-auto
+            w-auto
+            h-[320px]
+            md:w-[auto]
+            md:h-[350px]
+            overflow-hidden
+            rounded-[0_0_300px_300px]
+            md:rounded-[0_0_580px_565px]">
+
+                    <!-- Blau Round -->
+                    <div class="absolute top-0 left-0 w-20 h-20 md:w-46 md:h-46 rounded-full bg-brand-blau "></div>
+
+                    <!-- Orange Round -->
+                    <div class="absolute bottom-0 right-0 w-60 h-60 md:w-80 md:h-80 rounded-full bg-brand-orange 
+  [--s:30deg]
+  [--p:240deg]
+  [mask:conic-gradient(from_var(--s),#0000,#000_1deg_var(--p),#0000_calc(var(--p)+1deg))]
+"></div>
+
+                    <!-- Foto -->
+
+                    <img class="relative h-full w-full object-contain object-bottom" src="/media/69e932de.png"
+                        alt="Kseniia Romanenko">
+
+                </div>
+
+            </div>
+            <div class="bg-brand-blau rounded-brand shadow-gray-900 shadow-2xl text-white p-3 col-span-3
+                md:col-span-1 md:w-[200px] lg:w-[250px] ">
+                <ul class="flex flex-wrap justify-center items-center lg:justify-start lg:items-start
+                md:flex-row lg:flex-col">
+                    <li class="p-6  basis-[45%] border-b-2 border-r-2 
+                    md:border-b-2 md:border-r-0 border-dotted  border-brand-orange">
+                        <span class="text-2xl text-brand-orange font-bold">10+</span><br>
+                        Frontend-Projekte
+                    </li>
+                    <li class="p-6  basis-[45%] border-b-2
+                    md:border-b-2 md:border-r-0 border-dotted  border-brand-orange">
+                        <span class="text-2xl text-brand-orange font-bold">500+</span><br>
+                        Lernstunden
+                    </li>
+                    <li class="p-6  basis-[45%]  border-r-2 
+                    md:border-b-2 md:border-r-0 border-dotted  border-brand-orange">
+                        <span class="text-2xl text-brand-orange font-bold">8+</span><br>
+                        Technologien
+                    </li>
+                    <li class="p-6  basis-[45%]">
+                        <span class="text-2xl text-brand-orange font-bold">50+</span><br>
+                        Abgeschlossene Aufgaben
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- About Me -->
+        <div id="ubermich" class="about  text-brand-light flex
+        bg-brand-blau shadow-gray-900 shadow-2xl rounded-brand p-8 md:p-20 flex-col gap-8 justify-between 
+        md:flex-row">
+            <div class="md:basis-[60%] mx-3">
+                <span class="text-brand-grey">About Me</span>
+                <h2 class="text-3xl mb-5 font-bold">Moderne <span class="text-brand-orange">Weblösungen</span> <br>für
+                    responsive Webseiten</h2>
+                <p>Frontend Entwicklung mit HTML, CSS, Tailwind CSS und JavaScript für moderne und responsive Webseiten.
+                </p>
+                <ul class="my-10 flex ">
+                    <li class="basis-[45%] lg:w-[60%] border-2 border-brand-orange block">✓ Frontend Entwicklung</li>
+                    <li class="basis-[45%] lg:w-[60%] border-2 border-brand-orange block">✓ Responsive Webdesign</li>
+                    <li class="basis-[45%] lg:w-[60%] border-2 border-brand-orange block">✓ HTML, CSS & JavaScript</li>
+                    <li class="basis-[45%] lg:w-[60%] border-2 border-brand-orange block">✓ Tailwind CSS</li>
+                </ul>
+                <div class="info-box-item flex bg-brand-bg-blau rounded-brand mb-10 flex p-6 
+                justify-evenly gap-6">
+                    <div class="email"><span class="text-brand-grey">E-Mail</span><br>
+                        <a class="hover:text-brand-orange hover:underline"
+                            href="mailto:kontakt@webdev-portfolio.de">kontakt@webdev-portfolio.de</a>
+                    </div>
+
+                    <div class="linkedin"><span class="text-brand-grey">E-Mail</span><br>
+                        <a class="hover:text-brand-orange hover:underline"
+                            href="https://www.linkedin.com/in/kseniia-romanenko-web/">Kseniia Romanenko</a>
+                    </div>
+
+                </div>
+            </div>
+            <div class="md:w-[30%] mx-3">
+                <img src="/media/9f658cb0.png" alt="">
+            </div>
+        </div>
+        <!-- Services -->
+        <div id="servise" class="servise mt-10 mx-auto text-brand-light">
+            <span class="text-center block text-brand-grey">Popular Services</span>
+            <h2 class="text-center text-4xl">Moderne <span class="text-brand-orange">Webentwicklung</span> <br>für
+                Unternehmen und Projekte</h2>
+            <div>
+                <ul class="  grid md:grid-cols-2 mt-10 gap-8
+                ">
+                    <li
+                        class="group border-1 border-brand bg-brand-blau p-8 flex gap-4 rounded-brand items-center shadow-gray-900 shadow-2xl">
+                        <span class="text-3xl text-brand-orange ">01</span>
+                        <div>
+                            <h3 class="group-hover:text-brand-orange ">Frontend Entwicklung</h3>
+                            <p>Moderne Webseiten mit HTML, CSS, Tailwind CSS und JavaScript.</p>
+                        </div>
+                        <a href="#"
+                            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                            ↗
+                        </a>
+
+                    </li>
+                    <li
+                        class="group border-1 border-brand bg-brand-blau p-8 flex gap-4 rounded-brand items-center shadow-gray-900 shadow-2xl">
+                        <span class="text-3xl text-brand-orange ">02</span>
+                        <div>
+                            <h3 class="group-hover:text-brand-orange">Responsive Webdesign</h3>
+                            <p>Optimale Darstellung auf Desktop, Tablet und Smartphone.</p>
+                        </div>
+                        <a href="#"
+                            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                            ↗
+                        </a>
+
+                    </li>
+                    <li
+                        class="group border-1 border-brand bg-brand-blau p-8 flex gap-4 rounded-brand items-center shadow-gray-900 shadow-2xl">
+                        <span class="text-3xl text-brand-orange ">03</span>
+                        <div>
+                            <h3 class="group-hover:text-brand-orange">Landing Pages</h3>
+                            <p>Übersichtliche und moderne Webseiten für Produkte und Dienstleistungen.</p>
+                        </div>
+                        <a href="#"
+                            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                            ↗
+                        </a>
+
+                    </li>
+                    <li
+                        class="group border-1 border-brand bg-brand-blau p-8 flex gap-4 rounded-brand items-center shadow-gray-900 shadow-2xl">
+                        <span class="text-3xl text-brand-orange ">04</span>
+                        <div>
+                            <h3 class="group-hover:text-brand-orange">UI / UX Umsetzung</h3>
+                            <p>Moderne Webseiten mit HTML, CSS, Tailwind CSS und JavaScript.</p>
+                        </div>
+                        <a href="#"
+                            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                            ↗
+                        </a>
+
+                    </li>
+                    <li
+                        class="group border-1 border-brand bg-brand-blau p-8 flex gap-4 rounded-brand items-center shadow-gray-900 shadow-2xl">
+                        <span class="text-3xl text-brand-orange ">05</span>
+                        <div>
+                            <h3 class="group-hover:text-brand-orange">Tailwind CSS</h3>
+                            <p>Schnelle Entwicklung moderner Benutzeroberflächen mit Tailwind CSS.</p>
+                        </div>
+                        <a href="#"
+                            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                            ↗
+                        </a>
+
+                    </li>
+                    <li
+                        class="group border-1 border-brand bg-brand-blau p-8 flex gap-4 rounded-brand items-center shadow-gray-900 shadow-2xl">
+                        <span class="text-3xl text-brand-orange ">06</span>
+                        <div>
+                            <h3 class="group-hover:text-brand-orange">Git & GitHub</h3>
+                            <p>Versionsverwaltung und Zusammenarbeit mit Git und GitHub.</p>
+                        </div>
+                        <a href="#"
+                            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                            ↗
+                        </a>
+
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- Technologies -->
+
+
+        <div id="technologies" class="technologies  text-brand-light flex mt-8
+        bg-brand-blau shadow-gray-900 shadow-2xl rounded-brand p-8 md:p-10 flex-col gap-8 justify-between 
+        md:flex-row">
+            <div class="md:basis-[30%] mx-3">
+                <span class="text-brand-grey">Frontend Technologien & Tools</span>
+                <h2 class="text-3xl mb-5 font-bold">Moderne <span class="text-brand-orange">Werkzeuge</span> <br>für die
+                    Entwicklung responsiver Webseiten.</h2>
+                <p>Erfahrung mit HTML, CSS, Tailwind CSS, JavaScript sowie modernen Tools für Webentwicklung und
+                    Versionsverwaltung.</p>
+
+            </div>
+            <div id="skills" class="skills md:w-[70%] mx-3">
+                <ul class=" flex gap-brand-gap flex-wrap flex-row  ">
+                    <li
+                        class="basis-[30%] md:basis-[33%] lg:basis-[20%] border-1 bg-brand-bg-blau p-brand-gap border-brand flex  flex-col  justify-center items-center">
+                        <img src="/media/html.png" class="w-[60%]" alt="html">
+                        HTML5
+                        <span class="bg-brand-blau px-5 py-2 rounded-brand w-[80%]">80%</span>
+                    </li>
+                    <li
+                        class="basis-[30%] md:basis-[33%] lg:basis-[20%] border-1 bg-brand-bg-blau p-brand-gap border-brand flex  flex-col  justify-center items-center">
+                        <img src="/media/css.png" class="w-[60%]" alt="css">
+                        HTML5
+                        <span class="bg-brand-blau px-5 py-2 rounded-brand w-[80%]">80%</span>
+                    </li>
+                    <li
+                        class="basis-[30%] md:basis-[33%] lg:basis-[20%] border-1 bg-brand-bg-blau p-brand-gap border-brand flex  flex-col  justify-center items-center">
+                        <img src="/media/javascript.png" class="w-[60%]" alt="js">
+                        HTML5
+                        <span class="bg-brand-blau px-5 py-2 rounded-brand w-[80%]">80%</span>
+                    </li>
+                    <li
+                        class="basis-[30%] md:basis-[33%] lg:basis-[20%] border-1 bg-brand-bg-blau p-brand-gap border-brand flex  flex-col  justify-center items-center">
+                        <img src="/media/html.png" class="w-[60%]" alt="html">
+                        HTML5
+                        <span class="bg-brand-blau px-5 py-2 rounded-brand w-[80%]">80%</span>
+                    </li>
+                    <li
+                        class="basis-[30%] md:basis-[33%] lg:basis-[20%] border-1 bg-brand-bg-blau p-brand-gap border-brand flex  flex-col  justify-center items-center">
+                        <img src="/media/css.png" class="w-[60%]" alt="css">
+                        HTML5
+                        <span class="bg-brand-blau px-5 py-2 rounded-brand w-[80%]">80%</span>
+                    </li>
+                    <li
+                        class="basis-[30%] md:basis-[33%] lg:basis-[20%] border-1 bg-brand-bg-blau p-brand-gap border-brand flex  flex-col  justify-center items-center">
+                        <img src="/media/javascript.png" class="w-[60%]" alt="js">
+                        HTML5
+                        <span class="bg-brand-blau px-5 py-2 rounded-brand w-[80%]">80%</span>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+
+
+        <!--projekte -->
+        <section id="projects" class="projects  px-5 py-20 text-brand-light">
+            <div class=" mx-auto">
+
+                <p class="text-center text-brand-grey">Latest Works</p>
+
+                <h2 class="mb-16 text-center text-3xl font-bold">
+                    Meine beliebten <span class="text-brand-orange">Projekte</span>
+                </h2>
+
+                <div class="grid gap-20">
+
+                    <!-- PROJECT 1 -->
+                    <article class="grid gap-8 md:grid-cols-2 md:items-center">
+                        <img src="/media/auto-magazin.png" alt="Coffee Blog Projekt"
+                            class="h-80 w-full rounded-brand object-cover">
+
+                        <div>
+                            <p class="mb-3 text-brand-orange">Online-Shop (OpenCart)</p>
+                            <h3 class="mb-4 text-3xl font-bold">Web Projekt - AUTO-MAGAZIN</h3>
+                            <p class="mb-6 text-brand-grey">
+                                Responsive Blog-Webseite mit HTML, CSS und Tailwind CSS.
+                            </p>
+                            <a href="#"
+                                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                                ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 2 mirror -->
+                    <article class="grid gap-8 md:grid-cols-2 md:items-center">
+                        <img src="/media/shappa.png" alt="Portfolio Projekt"
+                            class="h-80 w-full rounded-brand object-cover md:order-2">
+
+                        <div class="md:order-1">
+                            <p class="mb-3 text-brand-orange">Frontend Entwicklung</p>
+                            <h3 class="mb-4 text-3xl font-bold">E-Commerce Landingpage</h3>
+                            <p class="mb-6 text-brand-grey">
+                                Persönliche Landingpage mit Hero-Bereich, Projekten, Technologien und Kontaktformular.
+                            </p>
+                            <a href="#"
+                                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                                ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 3 -->
+                    <article class="grid gap-8 md:grid-cols-2 md:items-center">
+                        <img src="/media/sport-atletick.png" alt="Business Landingpage Projekt"
+                            class="h-80 w-full rounded-brand object-cover">
+
+                        <div>
+                            <p class="mb-3 text-brand-orange">Responsive Design</p>
+                            <h3 class="mb-4 text-3xl font-bold">SPORT-ATHLETIC (E-Commerce - Sportartikel)</h3>
+                            <p class="mb-6 text-brand-grey">
+                                Moderne Webseite für ein kleines Unternehmen mit klarer Struktur und responsivem Layout.
+                            </p>
+                            <a href="#"
+                                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                                ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 4 mirror -->
+                    <article class="grid gap-8 md:grid-cols-2 md:items-center">
+                        <img src="/media/shappa.png" alt="Portfolio Projekt"
+                            class="h-80 w-full rounded-brand object-cover md:order-2">
+
+                        <div class="md:order-1">
+                            <p class="mb-3 text-brand-orange">Frontend Entwicklung</p>
+                            <h3 class="mb-4 text-3xl font-bold">E-Commerce VASHA-OPTIKA</h3>
+                            <p class="mb-6 text-brand-grey">
+                                Persönliche Landingpage mit Hero-Bereich, Projekten, Technologien und Kontaktformular.
+                            </p>
+                            <a href="#"
+                                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-grey hover:border-brand-orange hover:text-brand-orange">
+                                ↗
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact FORMS-->
+
+
+        <section id="contact"
+            class=" contact bg-brand-blau px-5 py-20 mb-5 text-brand-light rounded-brand shadow-2xl shadow-black">
+            <div class="container mx-auto grid gap-12 lg:grid-cols-[30%_60%] lg:items-start">
+
+                <!-- LEFT TEXT -->
+                <div>
+                    <p class="mb-4 text-brand-grey">Get In Touch</p>
+
+                    <h2 class="mb-8 text-3xl font-bold leading-tight md:text-4xl">
+                        Lass uns über dein
+                        <span class="text-brand-orange">nächstes Projekt</span>
+                        sprechen
+                    </h2>
+
+                    <p class="mb-10 text-brand-grey">
+                        Hast du eine Idee oder möchtest du eine moderne Webseite erstellen?
+                        Schreib mir gerne eine Nachricht.
+                    </p>
+
+                    <ul class="space-y-5 text-lg">
+                        <li class="flex items-center gap-4">
+                            <span class="rounded-full bg-brand-orange px-3 py-1 text-black">✓</span>
+                            Responsive Webdesign
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="rounded-full bg-brand-orange px-3 py-1 text-black">✓</span>
+                            Frontend Entwicklung
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="rounded-full bg-brand-orange px-3 py-1 text-black">✓</span>
+                            Sauberer Code
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="rounded-full bg-brand-orange px-3 py-1 text-black">✓</span>
+                            Tailwind CSS
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- FORM -->
+                <form class="grid gap-6 md:grid-cols-2">
+
+                    <div>
+                        <label for="name" class="mb-3 block font-semibold">Vollständiger Name</label>
+                        <input id="name" type="text" placeholder="Dein Name"
+                            class="w-full rounded-brand border border-white/10 bg-white/10 p-4 outline-none placeholder:text-brand-grey focus:border-brand-orange">
+                    </div>
+
+                    <div>
+                        <label for="email" class="mb-3 block font-semibold">E-Mail-Adresse</label>
+                        <input id="email" type="email" placeholder="deine@email.de"
+                            class="w-full rounded-brand border border-white/10 bg-white/10 p-4 outline-none placeholder:text-brand-grey focus:border-brand-orange">
+                    </div>
+
+                    <div>
+                        <label for="phone" class="mb-3 block font-semibold">Telefonnummer</label>
+                        <input id="phone" type="tel" placeholder="+49 123 456789"
+                            class="w-full rounded-brand border border-white/10 bg-white/10 p-4 outline-none placeholder:text-brand-grey focus:border-brand-orange">
+                    </div>
+
+                    <div>
+                        <label for="subject" class="mb-3 block font-semibold">Betreff</label>
+                        <input id="subject" type="text" placeholder="Betreff"
+                            class="w-full rounded-brand border border-white/10 bg-white/10 p-4 outline-none placeholder:text-brand-grey focus:border-brand-orange">
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label for="message" class="mb-3 block font-semibold">Nachricht</label>
+                        <textarea id="message" rows="6" placeholder="Nachricht schreiben..."
+                            class="w-full rounded-brand border border-white/10 bg-white/10 p-4 outline-none placeholder:text-brand-grey focus:border-brand-orange"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-fit rounded-brand bg-brand-orange px-8 py-4 font-semibold text-black hover:bg-brand-orange-2">
+                        Nachricht senden →
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+
+
+    </main>
+    <footer class="bg-brand-blau text-brand-light border-t  border-brand-orange py-10">
+        <div class="max-w-[80%]  mx-auto px-5">
+
+            <div class="grid gap-10 md:grid-cols-3">
+
+                <div>
+                    <h3 class="mb-4 text-3xl font-bold">&lt;/ WEB &gt;</h3>
+
+                    <p class="text-brand-grey">
+                        Moderne Frontend-Entwicklung mit Fokus auf Responsive Design.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 text-xl font-semibold">
+                        Navigation
+                    </h3>
+
+                    <ul class="space-y-2">
+                        <li><a href="#ubermich">Über mich</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#technologies">Technologien</a></li>
+                        <li><a href="#projects">Projekte</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 text-xl font-semibold">
+                        Kontakt
+                    </h3>
+
+                    <p>kontakt@webdev-portfolio.de</p>
+                    <p>Berlin, Deutschland</p>
+                </div>
+
+            </div>
+
+            <div class="mt-10 border-t border-white/10 pt-6 text-center text-sm text-brand-grey">
+                © 2026 Kseniia Romanenko. Alle Rechte vorbehalten.
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+
+ @theme {
+    /* --color definiert Farben */
+    --color-primary: #ccc;
+    --color-brand-light: #dbeafe;
+    --color-brand: #3b82f6;
+    --color-brand-dark: #1e3a8a;
+    --color-brand-grey: #a8a8a8;
+    --color-brand-blau: #0e1331;
+    --color-brand-bg-blau:#32395e;
+    --color-brand-blau-border: #0814a8;
+    --color-brand-orange: #f03a00;
+    --color-brand-orange-2: #f3681d;
+
+    /* --radius -> entspricht border-radius  */
+    --radius-brand: 1.5rem;
+    --radius-brand-sm: 0.5rem;
+
+    /* --spacing - definiert die Abstände */
+    --spacing-brand-gap: 2rem;
+    --spacing-brand-gap-groß: 8rem;
+    --spacing-section: 8rem;
+    --spacing-block: 4rem;
+    --spacing-card: 2rem;
+
+    /* box shadow */
+    --shadow-brand:0px 3px 15px 0px #BABABA;
+
+    --width-brand: 80vw;
+}
+
+body::before {
+  content: "";
+
+  position: fixed;
+  inset: 0;
+
+  z-index: -1;
+  pointer-events: none;
+  animation: moveLines 20s linear infinite;
+
+  background:
+    repeating-linear-gradient(
+      to right,
+      transparent,
+      transparent 89px,
+      rgba(255, 255, 255, 0.05) 91px
+    );
+}
+
+@keyframes moveLines {
+  from {
+    background-position-x: 0;
+  }
+
+  to {
+    background-position-x: 45px;
+  }
+}
